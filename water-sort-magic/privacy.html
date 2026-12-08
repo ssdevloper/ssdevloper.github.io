@@ -21,7 +21,7 @@ body {
 header {
     text-align: center;
     padding: 25px;
-    color: #ff3655;
+    color: #e8c988;
     font-size: 26px;
     font-weight: 900;
     letter-spacing: 4px;
@@ -82,21 +82,21 @@ footer {
 
 <main>
 
-<a href="index.html">← Back to Home</a>
+<a href="index.html">â† Back to Home</a>
 
 <h1>Privacy Policy</h1>
 
 <p><strong>Water Sort - Magic Puzzle Game</strong></p>
 
 <p class="date">
-Last updated: December 7, 2026
+Last updated: December 8, 2026
 </p>
 
 <div class="notice">
 Developer: SSDEVLOPER<br>
 Application: Water Sort - Magic Puzzle Game<br>
 Package: com.ssdevloper.watersortmagic<br>
-Status: Pre-release privacy policy draft
+Status: Ready for Production Release (v0.5.4+ / Play Store) (Firebase Cloud Messaging + Google AdMob + UMP + Play Billing)
 </div>
 
 <h2>1. Introduction</h2>
@@ -114,7 +114,8 @@ water sorting puzzle experience while respecting
 player privacy and applicable privacy rights.
 </p>
 
-<h2>2. Player Information</h2>
+<h2>2. Player Information &amp; Firebase Google Analytics</h2>
+<p>Core offline gameplay requires no account or login. In addition, the application uses <strong>Google Analytics for Firebase</strong> (project <code>water-sort-magic-puzzle</code>) to collect anonymous gameplay, session engagement, screen view, app-version, device/OS, and coarse IP-based country/city statistics so SSDEVLOPER can fix startup/compatibility issues and balance puzzle difficulty. Analytics never collects your nickname, email, precise GPS location, or private credentials, and can be toggled anytime in Settings &rarr; Privacy Preferences.</p>
 
 <p>
 Core offline gameplay does not require a
@@ -228,10 +229,12 @@ to core gameplay.
 </p>
 
 <p>
-If remote push notifications are enabled in
-a future version, this policy will be updated
-to describe the relevant data processing
-and notification service.
+Remote push notifications are powered by <strong>Firebase Cloud Messaging (FCM)</strong>
+for Firebase project <code>water-sort-magic-puzzle</code>. When you enable notifications
+and grant Android permission, Firebase generates an app-instance registration token
+used solely to deliver topic announcements (such as daily puzzle reminders and updates).
+There is no server-side player database, Gold wallet sync, or mandatory account login.
+You can unsubscribe anytime in Settings or Android notification settings.
 </p>
 
 <h2>6. In-App Purchases</h2>
@@ -376,7 +379,7 @@ or data deletion, contact us through:
 </p>
 
 <p>
-<a href="../support.html">
+<a href="support.html">
 SSDEVLOPER Developer Support
 </a>
 </p>
@@ -398,3 +401,4 @@ ssdevloper.github.io
 
 </body>
 </html>
+
